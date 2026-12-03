@@ -214,6 +214,7 @@ ${body}
     <p>&copy; ${new Date().getFullYear()} Local Pick &middot; <a href="/privacy">Privacy Policy</a> &middot; <a href="/terms">Terms of Service</a></p>
   </div>
 </footer>${iosNav}
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "731fd4c8135b44659680de5d7f03e8d6"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
 `;
