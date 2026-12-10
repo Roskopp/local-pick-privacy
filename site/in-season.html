@@ -7,6 +7,7 @@
 <meta name="description" content="A seasonal foraging calendar: which fruit, nuts and herbs are ripe in spring, summer, autumn and winter, and how to tell when they’re ready to pick.">
 <link rel="canonical" href="https://local-pick.com/in-season">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
+<meta name="apple-itunes-app" content="app-id=6831013392">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Local Pick">
 <meta property="og:url" content="https://local-pick.com/in-season">
@@ -789,6 +790,7 @@
         <p>Local Pick shows fruit trees, nut trees, herbs and drinking water near you, with ripeness updates from local foragers, photos and ratings. It’s free.</p>
         <div class="row">
         <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.localpick.app" target="_blank" rel="noopener">Get it on Google Play</a>
+        <a class="btn btn-primary" href="https://apps.apple.com/app/id6831013392" target="_blank" rel="noopener">Download on the App Store</a>
         </div>
       </div>
     </div>
@@ -801,6 +803,12 @@
     <p>&copy; 2026 Local Pick &middot; <a href="/privacy">Privacy Policy</a> &middot; <a href="/terms">Terms of Service</a></p>
   </div>
 </footer>
+<script>
+  (function () {
+    var ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    if (ios) document.getElementById('nav-get-app').href = 'https://apps.apple.com/app/id6831013392';
+  })();
+</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "731fd4c8135b44659680de5d7f03e8d6"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
