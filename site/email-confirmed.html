@@ -88,18 +88,25 @@
     <!-- Arrived from the confirmation email: the account is confirmed. -->
     <div class="state" id="confirmed">
       <div class="icon" aria-hidden="true">✅</div>
-      <h1>Your email is confirmed</h1>
-      <p>Thanks! Your Local Pick account is ready.</p>
-      <p>Go back to the Local Pick app and <b>log in</b> with your email and password.</p>
-      <p class="muted">Don't have the app on this phone? <a href="https://play.google.com/store/apps/details?id=com.localpick.app">Get it on Google Play</a>.</p>
+      <h1>You're confirmed!</h1>
+      <p>One more step: <b>open Local Pick and log in</b> with the email and password you signed up with.</p>
+      <ol>
+        <li>Close this page.</li>
+        <li>Open the Local Pick app.</li>
+        <li>Tap <b>Log in</b> and enter your email and password.</li>
+      </ol>
+      <p class="muted">You only need to confirm once. If this email also opens on another device, you can ignore that.</p>
+      <p class="muted stores">Don't have the app on this phone? Get it on <a href="https://apps.apple.com/app/id6831013392">the App Store</a> or <a href="https://play.google.com/store/apps/details?id=com.localpick.app">Google Play</a>.</p>
     </div>
 
-    <!-- The link was used already, or it's too old. -->
+    <!-- The link was used already (often: opened a second time on another
+         device, e.g. the same email on a computer), or it's too old.
+         Supabase answers both the same way, so lead with the common case. -->
     <div class="state" id="expired">
-      <div class="icon" aria-hidden="true">⏳</div>
-      <h1>This link has expired</h1>
-      <p>Confirmation links only work once, and for a limited time. If you've already confirmed, just log in.</p>
-      <p class="muted">Otherwise, open Local Pick and try to log in: if it says your email isn't confirmed yet, tap <b>Resend</b> and we'll email you a fresh link.</p>
+      <div class="icon" aria-hidden="true">🔗</div>
+      <h1>This link has already been used</h1>
+      <p>Confirmation links only work once. If you've tapped it before, maybe on your phone, <b>your email is already confirmed</b>. Just open Local Pick and log in.</p>
+      <p class="muted">Links also stop working after a while. If the app says your email isn't confirmed yet when you log in, tap <b>Resend</b> and we'll email you a fresh link.</p>
     </div>
 
     <!-- Opened without a confirmation code (e.g. visited directly). -->
@@ -112,7 +119,7 @@
 
     <noscript>
       <h1>Your email is confirmed</h1>
-      <p>Go back to the Local Pick app and log in with your email and password.</p>
+      <p>Open the Local Pick app and log in with your email and password.</p>
     </noscript>
   </div>
 </main>
